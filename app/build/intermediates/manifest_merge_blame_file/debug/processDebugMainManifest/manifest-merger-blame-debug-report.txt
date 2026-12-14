@@ -1,0 +1,42 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="fr.todoapp.app"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="35" />
+10
+11    <application
+11-->C:\Users\Arima\Documents\Codex\2026-12-04\je-x20\outputs\TodoApp\app\src\main\AndroidManifest.xml:2:5-6:19
+12        android:allowBackup="true"
+12-->C:\Users\Arima\Documents\Codex\2026-12-04\je-x20\outputs\TodoApp\app\src\main\AndroidManifest.xml:2:107-133
+13        android:debuggable="true"
+14        android:extractNativeLibs="false"
+15        android:label="Todo App"
+15-->C:\Users\Arima\Documents\Codex\2026-12-04\je-x20\outputs\TodoApp\app\src\main\AndroidManifest.xml:2:82-106
+16        android:supportsRtl="true"
+16-->C:\Users\Arima\Documents\Codex\2026-12-04\je-x20\outputs\TodoApp\app\src\main\AndroidManifest.xml:2:134-160
+17        android:theme="@android:style/Theme.Material.Light.NoActionBar" >
+17-->C:\Users\Arima\Documents\Codex\2026-12-04\je-x20\outputs\TodoApp\app\src\main\AndroidManifest.xml:2:18-81
+18        <activity
+18-->C:\Users\Arima\Documents\Codex\2026-12-04\je-x20\outputs\TodoApp\app\src\main\AndroidManifest.xml:3:9-5:20
+19            android:name="fr.todoapp.app.MainActivity"
+19-->C:\Users\Arima\Documents\Codex\2026-12-04\je-x20\outputs\TodoApp\app\src\main\AndroidManifest.xml:3:19-47
+20            android:exported="true" >
+20-->C:\Users\Arima\Documents\Codex\2026-12-04\je-x20\outputs\TodoApp\app\src\main\AndroidManifest.xml:3:48-71
+21            <intent-filter>
+21-->C:\Users\Arima\Documents\Codex\2026-12-04\je-x20\outputs\TodoApp\app\src\main\AndroidManifest.xml:4:13-154
+22                <action android:name="android.intent.action.MAIN" />
+22-->C:\Users\Arima\Documents\Codex\2026-12-04\je-x20\outputs\TodoApp\app\src\main\AndroidManifest.xml:4:28-79
+22-->C:\Users\Arima\Documents\Codex\2026-12-04\je-x20\outputs\TodoApp\app\src\main\AndroidManifest.xml:4:36-77
+23
+24                <category android:name="android.intent.category.LAUNCHER" />
+24-->C:\Users\Arima\Documents\Codex\2026-12-04\je-x20\outputs\TodoApp\app\src\main\AndroidManifest.xml:4:79-138
+24-->C:\Users\Arima\Documents\Codex\2026-12-04\je-x20\outputs\TodoApp\app\src\main\AndroidManifest.xml:4:89-136
+25            </intent-filter>
+26        </activity>
+27    </application>
+28
+29</manifest>
